@@ -10,6 +10,3 @@ def home():
 
 if __name__ == "__main__":
     app.run(debug=True, port=8000)
-@app.route("/about")
-def about():
-    return "<h1>About</h1><p>Made at Buildathon 2</p><a href='/'>Home</a>"
